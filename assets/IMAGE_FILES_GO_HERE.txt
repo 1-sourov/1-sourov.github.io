@@ -1,0 +1,9 @@
+Add these six files to this folder:
+hero-cover.jpg
+about-portrait.jpg
+gallery-01.jpg
+gallery-02.jpg
+gallery-03.jpg
+personal-portrait.jpg
+
+See ../README.md for aspect ratios and recommended pixel dimensions.

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#092522">
+  <meta name="description" content="The personal and marriage profile of Sourov.">
+  <title>Sourov | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Sourov, back to top">S<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#personal-details">Personal details</a>
+      <a href="#family">Family</a>
+      <a href="#contact" class="nav-contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introduction">
+      <img class="hero-image" src="assets/hero-cover.jpg" alt="Sourov outdoors" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">A personal profile</p>
+        <h1>SOUROV<span>.</span></h1>
+        <p class="hero-subtitle">A life built on faith, sincerity, and loyalty.</p>
+        <a class="text-link hero-link" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>06</span></div>
+    </section>
+
+    <section class="about section-light" id="about">
+      <div class="section-shell about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow eyebrow-dark">A little about me</p>
+          <h2>Get to<br><em>know me.</em></h2>
+          <p class="body-copy">I’m Sourov. I completed my Diploma in Mechanical Engineering in 2016 and am currently working as a Maintenance Engineer at KSRM. I consider myself straightforward, sincere, and a practicing Muslim who values honesty, loyalty, and mutual respect. To me, a meaningful relationship is built on trust, commitment, and understanding. I believe in being genuine about who I am and what I seek in a life partner. Above all, I value loyalty and wish to build a peaceful, loving, and lasting marriage based on shared values and faith.</p>
+          <div class="signature">Sourov<span> —</span></div>
+        </div>
+        <figure class="about-photo reveal reveal-delay">
+          <img src="assets/about-portrait.jpg" alt="Portrait of Sourov" loading="lazy">
+          <figcaption><span>01 / Portrait</span><span>Personal collection</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Moments & memories</p>
+            <h2>A few frames<br><em>of my world.</em></h2>
+          </div>
+          <p class="heading-note">Different moments, places, and sides of everyday life.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/gallery-01.jpg" aria-label="Enlarge gallery photo one">
+            <img src="assets/gallery-01.jpg" alt="Sourov enjoying an outdoor moment" loading="lazy">
+            <span class="gallery-count">01 <b>↗</b></span>
+          </button>
+          <button class="gallery-item reveal reveal-delay" type="button" data-lightbox="assets/gallery-02.jpg" aria-label="Enlarge gallery photo two">
+            <img src="assets/gallery-02.jpg" alt="Sourov in a relaxed indoor setting" loading="lazy">
+            <span class="gallery-count">02 <b>↗</b></span>
+          </button>
+          <button class="gallery-item reveal reveal-delay-2" type="button" data-lightbox="assets/gallery-03.jpg" aria-label="Enlarge gallery photo three">
+            <img src="assets/gallery-03.jpg" alt="A casual portrait of Sourov" loading="lazy">
+            <span class="gallery-count">03 <b>↗</b></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-section" id="personal-details">
+      <div class="section-shell profile-grid">
+        <div class="profile-content reveal">
+          <p class="eyebrow">The essentials</p>
+          <h2>Personal<br><em>details.</em></h2>
+          <dl class="details-list">
+            <div><dt>Full name</dt><dd>Sourov</dd></div>
+            <div><dt>Date of birth</dt><dd>31 December 1996</dd></div>
+            <div><dt>Age</dt><dd>29</dd></div>
+            <div><dt>Height</dt><dd>5′5″</dd></div>
+            <div><dt>Complexion</dt><dd>Dusky</dd></div>
+            <div><dt>Blood group</dt><dd>O Positive (O+)</dd></div>
+            <div><dt>Religion</dt><dd>Islam</dd></div>
+            <div><dt>Nationality</dt><dd>Bangladeshi</dd></div>
+            <div><dt>Education</dt><dd>Diploma in Mechanical Engineering, 2016</dd></div>
+            <div><dt>Profession</dt><dd>Maintenance Engineer, KSRM</dd></div>
+          </dl>
+        </div>
+        <figure class="profile-photo reveal reveal-delay">
+          <img src="assets/personal-portrait.jpg" alt="Sourov, personal portrait" loading="lazy">
+          <figcaption>Sourov <span>•</span> Chattogram</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="hobbies-section">
+      <div class="section-shell hobbies-shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">Outside the routine</p>
+            <h2>Hobbies &<br><em>interests.</em></h2>
+          </div>
+          <p class="heading-note">The little things that make life enjoyable.</p>
+        </div>
+        <div class="hobby-grid">
+          <article class="hobby-card reveal">
+            <span class="hobby-number">01</span>
+            <div class="hobby-icon" aria-hidden="true">✳</div>
+            <h3>Reading</h3>
+            <p>Books, manga, manhua, manhwa, and novels.</p>
+          </article>
+          <article class="hobby-card reveal reveal-delay">
+            <span class="hobby-number">02</span>
+            <div class="hobby-icon" aria-hidden="true">◉</div>
+            <h3>Watching</h3>
+            <p>Movies, anime, and documentaries.</p>
+          </article>
+          <article class="hobby-card reveal reveal-delay-2">
+            <span class="hobby-number">03</span>
+            <div class="hobby-icon" aria-hidden="true">⌁</div>
+            <h3>Exploring</h3>
+            <p>Traveling, discovering new places, and enjoying different cuisines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="family-section" id="family">
+      <div class="section-shell family-grid">
+        <div class="family-heading reveal">
+          <p class="eyebrow">Where I come from</p>
+          <h2>Family<br><em>background.</em></h2>
+          <p class="family-intro">A close family with religious, educated, and family-oriented values.</p>
+        </div>
+        <div class="family-card reveal reveal-delay">
+          <div class="family-row"><span>Father</span><strong>Hafizur Rahman</strong><small>Retired Government Employee</small></div>
+          <div class="family-row"><span>Mother</span><strong>Zasmin Akter</strong><small>Homemaker</small></div>
+          <div class="family-row"><span>Brother</span><strong>Hamidur Rahman</strong></div>
+          <div class="family-row"><span>Sister</span><strong>Hafiza</strong></div>
+          <div class="family-row"><span>Sibling position</span><strong>Second</strong></div>
+          <div class="family-row"><span>Family residence</span><strong>Gazipur, Bangladesh</strong></div>
+          <div class="family-note"><span class="note-mark">“</span><p>Grounded in faith, guided by respect, and connected by family.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="address-section">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">Places I call home</p><h2>Address &<br><em>residence.</em></h2></div>
+        </div>
+        <div class="address-grid">
+          <article class="address-card reveal">
+            <span class="address-label">Present address</span>
+            <span class="address-icon" aria-hidden="true">⌖</span>
+            <h3>Sitakinda</h3>
+            <p>Chattogram, Bangladesh</p>
+          </article>
+          <article class="address-card reveal reveal-delay">
+            <span class="address-label">Permanent address</span>
+            <span class="address-icon" aria-hidden="true">⌖</span>
+            <h3>Nabitexile</h3>
+            <p>Gazipur, Bangladesh</p>
+          </article>
+        </div>
+        <p class="address-note">Please verify the spellings of “Sitakinda” and “Nabitexile” before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact-section" id="contact">
+    <div class="contact-orb orb-one"></div><div class="contact-orb orb-two"></div>
+    <div class="section-shell contact-shell">
+      <div class="contact-top reveal">
+        <div><p class="eyebrow">For a conversation</p><h2>Get in<br><em>touch.</em></h2></div>
+        <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item reveal"><span class="contact-label">Phone number</span><a href="tel:+8801843621717">+880 1843 621717</a></div>
+        <div class="contact-item reveal reveal-delay"><span class="contact-label">Email address</span><a href="mailto:nettnx96@gmail.com">nettnx96@gmail.com</a></div>
+        <div class="contact-item reveal reveal-delay-2"><span class="contact-label">Guardian phone</span><a href="tel:+8801711572256">+880 1711 572256</a><a href="tel:+8801924335689">+880 1924 335689</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Sourov</span><span>Made with sincerity.</span><a href="#top">Return to beginning ↑</a></div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Expanded gallery image">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged image">×</button>
+    <img id="lightboxImage" src="" alt="Expanded portfolio photograph">
+  </dialog>
+</body>
+</html>
