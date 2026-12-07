@@ -1,4 +1,4 @@
-# Sourov — Personal / Marriage Profile Website
+# Sourov — Personal / Profile Website
 
 A responsive single-page portfolio made with plain HTML, CSS, and JavaScript. No build tools or package installation are required.
 
